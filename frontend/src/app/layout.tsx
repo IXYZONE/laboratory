@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "@/styles/App.css";
 
 export const metadata: Metadata = {
-  title: "web-app-standard",
-  description: "FastAPI + Next.js starter template",
+  title: "研究室 出欠管理",
+  description: "研究室メンバーの在室状態を管理するアプリ",
 };
 
 type RootLayoutProps = Readonly<{

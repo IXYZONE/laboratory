@@ -1,0 +1,240 @@
+.attendance-page {
+  min-height: 100vh;
+  background: #f4f6f5;
+  color: #1f2933;
+}
+
+.attendance-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 56px;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid #d8dfdc;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.app-header__label {
+  margin: 0 0 8px;
+  color: #5d6b66;
+  font-size: 0.95rem;
+}
+
+.app-header__summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #d8dfdc;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.app-header__summary span {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.app-header__summary small {
+  color: #5d6b66;
+}
+
+.add-member-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 1px solid #d8dfdc;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.add-member-form label {
+  font-weight: 700;
+}
+
+.add-member-form div {
+  display: flex;
+  gap: 10px;
+}
+
+.add-member-form input,
+.member-card__edit input {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #c5cfcb;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2933;
+  font: inherit;
+}
+
+.add-member-form p,
+.member-card__error {
+  margin: 0;
+  color: #a23b3b;
+  font-size: 0.9rem;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.member-card {
+  display: grid;
+  gap: 18px;
+  min-height: 290px;
+  padding: 18px;
+  border: 1px solid #d8dfdc;
+  border-radius: 8px;
+}
+
+.member-card--in {
+  background: #e7f6ed;
+  border-color: #b8dec6;
+}
+
+.member-card--out {
+  background: #f0f2f1;
+}
+
+.member-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.member-card h2 {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+.member-card__status {
+  flex: 0 0 auto;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #2f5f43;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.member-card__edit {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 8px;
+  width: 100%;
+}
+
+.member-card__details {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.member-card__details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(82, 96, 91, 0.18);
+}
+
+.member-card__details dt {
+  color: #5d6b66;
+  font-size: 0.9rem;
+}
+
+.member-card__details dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 700;
+}
+
+.member-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-self: end;
+}
+
+button {
+  min-height: 40px;
+  padding: 9px 12px;
+  border: 1px solid #b8c3bf;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1f2933;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: #52605b;
+}
+
+button:disabled {
+  color: #9aa5a1;
+  cursor: not-allowed;
+}
+
+.primary-button {
+  border-color: #247c54;
+  background: #247c54;
+  color: #ffffff;
+}
+
+.danger-button {
+  border-color: #b94a48;
+  color: #9d2f2d;
+}
+
+@media (max-width: 960px) {
+  .member-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .attendance-shell {
+    width: min(100% - 24px, 1180px);
+    padding-top: 20px;
+  }
+
+  .app-header,
+  .add-member-form div {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .app-header__summary {
+    justify-content: space-between;
+  }
+
+  .member-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .member-card__edit {
+    grid-template-columns: 1fr;
+  }
+}
